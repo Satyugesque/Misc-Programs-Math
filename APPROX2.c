@@ -5,7 +5,7 @@
 int main()
 {
 float S = 0;
-int n = 6;
+int n = 2;
 int i = 0;
 long int approximation_lim = 1000;
 
@@ -27,4 +27,5 @@ for( i = 0 ; i < approximation_lim ; i++ )
 printf(" for n = %d , S = %f , with an approximation of %d terms \n", n , S, i);
 
     return 0;
+
 }
